@@ -1,0 +1,18 @@
+# Real config (contains secrets)
+config.env
+
+# Logs
+*.log
+
+# Backups
+*.bak
+*.backup
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
